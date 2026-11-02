@@ -1,6 +1,6 @@
 # Site settings
-title: "Burhanettin Nacar"
-description: "Senior backend engineer writing about distributed systems, Java, applied AI, and production software engineering."
+title: "Burhanettin Nacar | Software Engineering Manager"
+description: "Software Engineering Manager with 12+ years of experience in enterprise applications, distributed systems, and scalable backend solutions. Writing about Java, applied AI, and engineering leadership."
 url: "https://bnacar.dev"
 author:
   name: "Burhanettin Nacar"
@@ -41,13 +41,13 @@ contact_address: ""
 header_contact_info: ""
 display_header_contact_info: "false"
 
-header_intro: "<p>Software Engineering Manager with more than 10 years of backend development experience and a strong technical background in Java, Spring, microservices, distributed systems, CI/CD, and databases.</p><p>After many years of hands on software development, my focus has expanded toward engineering leadership, team development, delivery, and cross functional collaboration.</p><p>I enjoy helping teams create clarity, improve the way they work, and build high quality software in a sustainable way.</p><p>Alongside engineering management, I continue to explore applied AI, including MCP servers, agentic tools, and LLM integrations.</p>"
+header_intro: "<p>Software Engineering Manager with 12+ years of experience building enterprise applications, distributed systems, and scalable backend solutions.</p><p>At insightsoftware, I lead a team of 8 software engineers, with direct responsibility for hiring, performance management, and career development. My team has grown from 3 to 8 engineers, and I focus on building an environment where people can grow and deliver high-quality software.</p><p>My background is deeply technical, particularly in Java, Spring Boot, microservices, software architecture, and CI/CD. I continue to explore applied AI, developer productivity, and open-source engineering.</p>"
 
 looking_for_work: "yes"
 
 section_experience: true
 section_education: true
-section_projects: false
+section_projects: true
 section_skills: false
 section_recognition: false
 section_links: false

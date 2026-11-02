@@ -6,10 +6,15 @@
   roles:
     - position: Software Engineering Manager
       duration: Sep, 2026 &mdash; Present
-      summary:
+      achievements:
+        - Lead a team of 8 software engineers, with direct responsibility for hiring, performance management, and career development.
+        - Grew the team from 3 to 8 engineers, supporting individual growth and high-quality software delivery.
     - position: Senior Software Engineer
       duration: Oct, 2022 &mdash; Sep, 2026
-      summary:
+      achievements:
+        - Improved CI/CD workflows with Jenkins to support repeatable builds and software delivery.
+        - Contributed to application modernization across enterprise backend systems using Java and Spring Boot.
+        - Explored applied AI and developer productivity through MCP servers, agentic tools, and LLM integrations.
 
 - company: Evolve Squads
   roles:

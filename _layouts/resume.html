@@ -33,6 +33,13 @@ layout: default
               <span class="resume-item-date">{{ role.duration }}</span>
             </div>
             {% if role.summary %}<p class="resume-item-copy">{{ role.summary }}</p>{% endif %}
+            {% if role.achievements %}
+            <ul class="resume-item-list">
+              {% for achievement in role.achievements %}
+              <li>{{ achievement }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
           </div>
         </li>
         {% endfor %}
@@ -80,10 +87,10 @@ layout: default
 <!-- begin Projects -->
 <section class="content-section">
   <header class="section-header">
-    <h2>Projects</h2>
+    <h2>Featured Projects</h2>
   </header>
 
-  {% for project in site.data.projects %}
+  {% for project in site.data.projects limit:2 %}
   <div class="resume-item" itemscope itemtype="http://schema.org/CreativeWork">
     <meta itemprop="creator" content="{{ site.name }}" itemtype="http://schema.org/Person" />
     <div class="resume-item-header">
@@ -96,6 +103,7 @@ layout: default
   {% endfor %}
 
 </section>
+<p class="resume-item-copy"><a href="{{ '/projects/' | relative_url }}">View all projects</a></p>
 <!-- end Projects -->
 {% endif %}
 
